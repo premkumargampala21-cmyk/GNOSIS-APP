@@ -1,0 +1,40 @@
+import type { RawQuestionTuple } from '../../types/quiz.ts';
+
+export const SPORTS_NEW_TOPICS: Record<string, RawQuestionTuple[]> = {
+  'sports:olympics-athletics': [
+    ['How many interlocking rings appear on the official Olympic flag?', ['Five', 'Four', 'Six', 'Seven'], 0, 'easy', 'The five interlocking rings represent the five inhabited continents united by Olympism.'],
+    ['What is the exact distance of a standard Olympic Marathon race?', ['42.195 km (26.2 miles)', '40.0 km', '35.5 km', '50.0 km'], 0, 'medium', 'The modern marathon distance of 42.195 km was standardized after the 1908 London Olympics.'],
+    ['Who holds the men’s 100m (9.58s) and 200m (19.19s) track world records?', ['Usain Bolt', 'Carl Lewis', 'Yohan Blake', 'Noah Lyles'], 0, 'easy', 'Jamaican sprinter Usain Bolt set both records at the 2009 Berlin World Championships.'],
+    ['Which Indian athlete won historic Olympic gold in Men’s Javelin Throw at Tokyo 2020?', ['Neeraj Chopra', 'Abhinav Bindra', 'Milkha Singh', 'Anju Bobby George'], 0, 'easy', 'Neeraj Chopra threw 87.58m to win India’s first Olympic gold medal in athletics.'],
+    ['Who became India’s first-ever individual Olympic gold medalist at Beijing 2008?', ['Abhinav Bindra (10m Air Rifle)', 'Rajyavardhan Singh Rathore', 'Sushil Kumar', 'PV Sindhu'], 0, 'medium', 'Shooter Abhinav Bindra won India’s first individual Olympic gold in 2008.'],
+    ['Which ancient Greek city hosted the original ancient Olympic Games starting around 776 BCE?', ['Olympia', 'Athens', 'Sparta', 'Corinth'], 0, 'easy', 'The ancient Games were held in Olympia in honor of Zeus.'],
+    ['How many events make up the Olympic Men’s Decathlon?', ['10 track and field events', '7 events', '5 events', '12 events'], 0, 'easy', 'The Decathlon tests athletes across 10 disciplines over two consecutive days.'],
+    ['Which American swimmer holds the all-time record for most Olympic medals (28 medals, 23 gold)?', ['Michael Phelps', 'Mark Spitz', 'Caeleb Dressel', 'Katie Ledecky'], 0, 'easy', 'Michael Phelps retired with 28 Olympic medals including 23 golds across four Games.'],
+    ['Which city hosted the 2024 Summer Olympic Games?', ['Paris', 'Tokyo', 'Los Angeles', 'London'], 0, 'easy', 'Paris hosted the 2024 Summer Olympics a century after its 1924 Games.'],
+    ['What is the length of one full lap on a standard outdoor Olympic running track (Lane 1)?', ['400 meters', '200 meters', '500 meters', '800 meters'], 0, 'medium', 'A standard international athletics track measures 400 meters along the inside lane.'],
+  ],
+  'sports:badminton-tennis': [
+    ['How many points are required to win a standard badminton game (assuming a 2-point lead)?', ['21 points', '15 points', '11 points', '25 points'], 0, 'easy', 'Modern rally-scoring badminton plays best of 3 games to 21 points (capped at 30).'],
+    ['What is the traditional name of the feathered projectile used in badminton?', ['Shuttlecock (or birdie)', 'Puck', 'Wicket', 'Pommel'], 0, 'easy', 'Tournament shuttlecocks are made from 16 goose or duck feathers set into a cork base.'],
+    ['Which Indian badminton star won Olympic silver (Rio 2016) and bronze (Tokyo 2020)?', ['P. V. Sindhu', 'Saina Nehwal', 'Lakshya Sen', 'Ashwini Ponnappa'], 0, 'easy', 'P. V. Sindhu became the first Indian woman to win two individual Olympic medals.'],
+    ['Which prestigious men’s team badminton trophy did India win for the first time in 2022?', ['Thomas Cup', 'Uber Cup', 'Sudirman Cup', 'All England Trophy'], 0, 'medium', 'India defeated 14-time champion Indonesia 3–0 in Bangkok to lift the 2022 Thomas Cup.'],
+    ['What are the four annual Grand Slam tournaments in professional tennis?', ['Australian Open, French Open, Wimbledon, US Open', 'Wimbledon, Miami Open, Madrid Open, Rome', 'Davis Cup, Laver Cup, Olympics, ATP Finals', 'Monte Carlo, Indian Wells, Paris, Tokyo'], 0, 'easy', 'Winning all four Grand Slams in a calendar year is the pinnacle achievement in tennis.'],
+    ['Which Grand Slam is the ONLY one played on natural grass courts?', ['Wimbledon', 'French Open (Roland-Garros)', 'US Open', 'Australian Open'], 0, 'easy', 'Wimbledon in London maintains historic grass courts, while Roland-Garros uses red clay.'],
+    ['In tennis scoring, what word represents a score of ZERO points in a game?', ['Love', 'Deuce', 'Zero-Set', 'Let'], 0, 'easy', 'Tennis uses "Love" for zero, followed by 15, 30, 40, and Game.'],
+    ['What term describes a 40–40 tied score in a tennis game where a player must win two straight points?', ['Deuce', 'Tiebreak', 'Fault', 'Match Point'], 0, 'easy', 'At Deuce, winning one point gives Advantage, and winning the next takes the game.'],
+    ['Who holds the record for most Men’s Singles Grand Slam titles (24)?', ['Novak Djokovic', 'Rafael Nadal', 'Roger Federer', 'Pete Sampras'], 0, 'medium', 'Novak Djokovic surpassed Rafael Nadal (22) and Roger Federer (20) with his 24th Slam in 2023.'],
+    ['What happens if a tennis serve clips the top of the net cord and still lands inside the correct service box?', ['Let (the serve is replayed without penalty)', 'Automatic point to receiver', 'Double fault', 'Serve switches sides'], 0, 'hard', 'A legal serve touching the net cord is called a "Let" and replayed.'],
+  ],
+  'sports:kabaddi-basketball': [
+    ['How many players per team are on the mat at the start of a standard Kabaddi match?', ['7 players', '5 players', '9 players', '11 players'], 0, 'easy', 'Each Kabaddi team fields 7 active players on the mat with up to 5 substitutes.'],
+    ['What word must a Kabaddi raider continuously chant aloud in one single breath inside the opponent’s half?', ['"Kabaddi, Kabaddi..." (cant)', '"Bonus, Bonus"', '"Lona, Lona"', '"Tackle, Tackle"'], 0, 'easy', 'Breaking the continuous "Kabaddi" cant during a raid puts the raider out.'],
+    ['What is a "Super Raid" in Pro Kabaddi League rules?', ['A single raid scoring 3 or more points', 'Tackling with 3 or fewer defenders', 'Crossing the baulk line backwards', 'A raid lasting 30 seconds'], 0, 'medium', 'Any raid that nets 3 or more points (touches + bonus) counts as a Super Raid.'],
+    ['How many bonus points are awarded for an "All Out" (Lona) when every opponent is eliminated?', ['2 extra points', '5 extra points', '1 extra point', '3 extra points'], 0, 'medium', 'Wiping out the entire defending squad awards 2 All Out points in addition to the final tackle/touch points.'],
+    ['When does the "Bonus Line" become active during a Kabaddi raid?', ['When the defending team has 6 or 7 players on the mat', 'When only 1 defender remains', 'Only in the final 2 minutes', 'At the very start of the second half only'], 0, 'hard', 'Crossing the Bonus Line cleanly earns 1 point only when 6 or 7 defenders are on court.'],
+    ['How many players per team are on a basketball court during regular play?', ['5 players', '6 players', '7 players', '4 players'], 0, 'easy', 'Basketball is played 5-on-5 on court (Point Guard, Shooting Guard, Small Forward, Power Forward, Center).'],
+    ['How many points is a field goal scored from behind the curved arc worth in basketball?', ['3 points', '2 points', '4 points', '1 point'], 0, 'easy', 'Shots behind the three-point line score 3 points, regular shots inside score 2, and free throws score 1.'],
+    ['What is the official height of a standard NBA / FIBA basketball hoop rim from the floor?', ['10 feet (3.05 meters)', '12 feet', '8.5 feet', '9 feet'], 0, 'medium', 'Basketball rims sit at exactly 10 feet (3.05 m) above the hardwood floor.'],
+    ['How long does an NBA or FIBA team have on the shot clock to attempt a shot touching the rim?', ['24 seconds', '30 seconds', '18 seconds', '12 seconds'], 0, 'medium', 'The 24-second shot clock prevents stalling and keeps pace fast.'],
+    ['What NBA violation occurs when a player takes more than two steps without dribbling the ball?', ['Traveling', 'Double Dribble', 'Goaltending', 'Backcourt Violation'], 0, 'easy', 'Moving illegally with the ball without dribbling is called Traveling and turns possession over.'],
+  ],
+};

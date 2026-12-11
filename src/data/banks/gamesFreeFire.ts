@@ -1,0 +1,19 @@
+import type { RawQuestionTuple } from '../../types/quiz.ts';
+
+export const GAMES_FREE_FIRE: RawQuestionTuple[] = [
+  ['What is the classic tropical island map that launched with Garena Free Fire?', ['Bermuda', 'Erangel', 'Miramar', 'Ascent'], 0, 'easy', 'Bermuda is Free Fire’s original flagship Battle Royale island map featuring Peak, Clock Tower, and Pochinok.'],
+  ['What victory message celebrates winning a Battle Royale match in Free Fire?', ['Booyah!', 'Chicken Dinner!', 'Victory Royale!', 'Ace!'], 0, 'easy', 'Winning a Free Fire match celebrates the player or squad with "Booyah!".'],
+  ['How many players typically drop into a standard Free Fire Battle Royale match?', ['50 players', '100 players', '20 players', '150 players'], 0, 'easy', 'Free Fire features fast-paced 10-minute matches designed for 50 players.'],
+  ['Which Free Fire character is famous for the active healing and speed aura ability "Drop the Beat"?', ['DJ Alok', 'Kelly', 'Chrono', 'Hayato'], 0, 'easy', 'DJ Alok’s Drop the Beat creates a 5m aura restoring HP and boosting ally movement speed.'],
+  ['What deployable defensive item creates a temporary protective barrier in front of a Free Fire player?', ['Gloo Wall', 'Smoke Orb', 'Shield Turret', 'Flash Dome'], 0, 'easy', 'Gloo Walls are deployable cover grenades central to Free Fire combat.'],
+  ['Which close-quarters 4v4 round-based mode uses an economy shop between rounds in Free Fire?', ['Clash Squad', 'Lone Wolf', 'Bomb Squad', 'Pet Rumble'], 0, 'medium', 'Clash Squad pits two teams of four against each other in best-of-seven economy rounds.'],
+  ['Which desert-themed map in Free Fire features wide canyons and the Refinery landmark?', ['Kalahari', 'Purgatory', 'Alpine', 'NeXTerra'], 0, 'medium', 'Kalahari is Free Fire’s arid desert map featuring locations like Refinery and Santa Catarina.'],
+  ['Which character’s "Dash" passive ability increases sprinting speed permanently?', ['Kelly', 'Misha', 'Paloma', 'Laura'], 0, 'easy', 'Kelly ("The Swift") increases running speed and awakens into Kelly "The Swift" with bonus first-shot damage.'],
+  ['Which character’s "Bushido" passive increases armor penetration as HP drops?', ['Hayato', 'Maxim', 'Andrew', 'Kla'], 0, 'hard', 'Hayato’s Bushido passive rewards low-HP duels with higher armor penetration.'],
+  ['Which futuristic Free Fire map introduced anti-gravity zones and portals at Zipway and Intellect Center?', ['NeXTerra', 'Bermuda Remastered', 'Purgatory', 'Alpine'], 0, 'hard', 'NeXTerra added futuristic architecture, anti-gravity areas, and teleportation portals.'],
+  ['Which 1v1 and 2v2 arena mode lets alternating players pick weapons in Free Fire?', ['Lone Wolf', 'Clash Squad', 'Craftland', 'Big Head'], 0, 'medium', 'Lone Wolf challenges solo or duo players in rapid elimination rounds inside the Iron Cage.'],
+  ['Which Free Fire weapon category uses Shotgun (SG) shells and includes the M1887 double-barrel?', ['Shotguns', 'Marksman Rifles', 'Light Machine Guns', 'Submachine Guns'], 0, 'medium', 'The M1887 is a high-burst two-round shotgun favored in close-range Clash Squad duels.'],
+  ['Which global DJ / celebrity collaboration event introduced the "Master of All" (Professor K) character?', ['KSHMR', 'Marshmello', 'Alan Walker', 'Cristiano Ronaldo'], 0, 'hard', 'Garena partnered with KSHMR to release Captain Booyah / K, featuring EP-to-HP Jiu-Jitsu and Psychology modes.'],
+  ['Which melee weapon in Free Fire is famously able to deflect bullets from behind when carried on your back?', ['Pan', 'Katana', 'Machete', 'Bat'], 0, 'medium', 'Carrying the metal Pan on your back blocks incoming gunfire from behind.'],
+  ['Who developed and published Free Fire globally in December 2017?', ['111dots Studio & Garena', 'Krafton', 'Supercell', 'Riot Games'], 0, 'hard', '111dots Studio developed Free Fire and Garena published it worldwide in late 2017.'],
+];

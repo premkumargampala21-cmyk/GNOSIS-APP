@@ -1,0 +1,6 @@
+{
+  "name": "GNOSIS — The Ultimate Knowledge Arena",
+  "description": "KNOW • THINK • WIN — A universe of knowledge, games, movies, sports, and academic quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
